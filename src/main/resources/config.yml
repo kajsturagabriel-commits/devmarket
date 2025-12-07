@@ -1,0 +1,136 @@
+# DevMarket - Konfiguracja
+# Najlepszy plugin sklepu z gradientami!
+
+# Startowe monety dla nowych graczy
+starting-money: 1000
+
+# Waluta
+currency:
+  name: "Monet"
+  symbol: "⛃"
+
+# Sklep - Kategorie i przedmioty
+shop:
+  categories:
+    blooki:
+      display-name: "<gradient:#FF6B6B:#4ECDC4>ʙʟᴏᴋɪ</gradient>"
+      icon: STONE
+      slot: 11
+      items:
+        stone:
+          material: STONE
+          display-name: "<gradient:#A0A0A0:#FFFFFF>ᴋᴀᴍɪᴇɴ</gradient>"
+          lore:
+            - "<gray>┌─────────────────┐"
+            - "<gradient:#FFD93D:#6BCB77>  ʙᴀᴢᴏᴡʏ ʙʟᴏᴋ ᴅᴏ ʙᴜᴅᴏᴡʏ"
+            - "<gradient:#FFD93D:#6BCB77>  ɪᴅᴇᴀʟɴʏ ɴᴀ ғᴜɴᴅᴀᴍᴇɴᴛʏ!</gradient>"
+            - "<gray>└─────────────────┘"
+            - ""
+            - "<yellow>⛃ Cena: <gradient:#FFD700:#FFA500>100 Monet</gradient>"
+            - "<green>✦ Ilość: <white>64x"
+            - ""
+            - "<gradient:#00F260:#0575E6>ᴋʟɪᴋɴɪᴊ ᴀʙʏ ᴋᴜᴘɪᴄ!</gradient>"
+          price: 100
+          amount: 64
+        
+        oak_log:
+          material: OAK_LOG
+          display-name: "<gradient:#8B4513:#D2691E>ᴅʀᴇᴡɴᴏ ᴅᴇʙᴏᴡᴇ</gradient>"
+          lore:
+            - "<gray>┌─────────────────┐"
+            - "<gradient:#8B4513:#D2691E>  ɴᴀᴊʟᴇᴘsᴢᴇ ᴅʀᴇᴡɴᴏ"
+            - "<gradient:#8B4513:#D2691E>  ᴅᴏ ʙᴜᴅᴏᴡʏ!</gradient>"
+            - "<gray>└─────────────────┘"
+            - ""
+            - "<yellow>⛃ Cena: <gradient:#FFD700:#FFA500>150 Monet</gradient>"
+            - "<green>✦ Ilość: <white>32x"
+            - ""
+            - "<gradient:#00F260:#0575E6>ᴋʟɪᴋɴɪᴊ ᴀʙʏ ᴋᴜᴘɪᴄ!</gradient>"
+          price: 150
+          amount: 32
+
+    narzedzia:
+      display-name: "<gradient:#FFA500:#FF6347>ɴᴀʀᴢᴇᴅᴢɪᴀ</gradient>"
+      icon: DIAMOND_PICKAXE
+      slot: 13
+      items:
+        iron_pickaxe:
+          material: IRON_PICKAXE
+          display-name: "<gradient:#C0C0C0:#E8E8E8>ᴢᴇʟᴀᴢɴʏ ᴋɪʟᴏғ</gradient>"
+          lore:
+            - "<gray>┌─────────────────┐"
+            - "<gradient:#FF6B6B:#4ECDC4>  sᴢʏʙᴋɪ ɪ ᴡʏᴛʀᴢʏᴍᴀʟʏ"
+            - "<gradient:#FF6B6B:#4ECDC4>  ᴋɪʟᴏғ ᴢ ᴢᴇʟᴀᴢᴀ!</gradient>"
+            - "<gray>└─────────────────┘"
+            - ""
+            - "<yellow>⛃ Cena: <gradient:#FFD700:#FFA500>500 Monet</gradient>"
+            - "<green>✦ Ilość: <white>1x"
+            - ""
+            - "<gradient:#00F260:#0575E6>ᴋʟɪᴋɴɪᴊ ᴀʙʏ ᴋᴜᴘɪᴄ!</gradient>"
+          price: 500
+          amount: 1
+        
+        diamond_sword:
+          material: DIAMOND_SWORD
+          display-name: "<gradient:#00CED1:#1E90FF>ᴅɪᴀᴍᴇɴᴛᴏᴡʏ ᴍɪᴇᴄᴢ</gradient>"
+          lore:
+            - "<gray>┌─────────────────┐"
+            - "<gradient:#FF0080:#FF8C00>  ᴍᴏᴄɴʏ ᴍɪᴇᴄᴢ"
+            - "<gradient:#FF0080:#FF8C00>  ᴢ ᴅɪᴀᴍᴇɴᴛᴏᴡ!</gradient>"
+            - "<gray>└─────────────────┘"
+            - ""
+            - "<yellow>⛃ Cena: <gradient:#FFD700:#FFA500>1500 Monet</gradient>"
+            - "<green>✦ Ilość: <white>1x"
+            - ""
+            - "<gradient:#00F260:#0575E6>ᴋʟɪᴋɴɪᴊ ᴀʙʏ ᴋᴜᴘɪᴄ!</gradient>"
+          price: 1500
+          amount: 1
+
+    jedzenie:
+      display-name: "<gradient:#FF6B9D:#C44569>ᴊᴇᴅᴢᴇɴɪᴇ</gradient>"
+      icon: COOKED_BEEF
+      slot: 15
+      items:
+        bread:
+          material: BREAD
+          display-name: "<gradient:#D4A574:#F5DEB3>ᴄʜʟᴇʙ</gradient>"
+          lore:
+            - "<gray>┌─────────────────┐"
+            - "<gradient:#FFD700:#FFA500>  sᴡɪᴇᴢʏ ᴄʜʟᴇʙ"
+            - "<gradient:#FFD700:#FFA500>  ɴᴀ ɢʟᴏᴅ!</gradient>"
+            - "<gray>└─────────────────┘"
+            - ""
+            - "<yellow>⛃ Cena: <gradient:#FFD700:#FFA500>50 Monet</gradient>"
+            - "<green>✦ Ilość: <white>16x"
+            - ""
+            - "<gradient:#00F260:#0575E6>ᴋʟɪᴋɴɪᴊ ᴀʙʏ ᴋᴜᴘɪᴄ!</gradient>"
+          price: 50
+          amount: 16
+
+# Wiadomości
+messages:
+  prefix: "<gradient:#FF6B6B:#4ECDC4>ᴅᴇᴠᴍᴀʀᴋᴇᴛ</gradient> <dark_gray>»</dark_gray>"
+  
+  shop-opened: "<green>✦ Otworzono sklep!"
+  
+  not-enough-money: "<red>✘ Nie masz wystarczająco monet! Potrzebujesz: <yellow>%required% ⛃"
+  
+  purchase-success: "<green>✓ Zakupiono <white>%item%<green> za <yellow>%price% ⛃"
+  
+  inventory-full: "<red>✘ Twój ekwipunek jest pełny!"
+  
+  money-balance: "<gradient:#FFD700:#FFA500>⛃ Twoje monety:</gradient> <white>%balance%"
+  
+  money-balance-other: "<gradient:#FFD700:#FFA500>⛃ Monety gracza %player%:</gradient> <white>%balance%"
+  
+  player-not-found: "<red>✘ Nie znaleziono gracza!"
+  
+  reload-success: "<green>✓ Plugin przeładowany pomyślnie!"
+  
+  transfer-success: "<green>✓ Przelano <yellow>%amount% ⛃<green> do <white>%player%"
+  
+  transfer-received: "<green>✓ Otrzymano <yellow>%amount% ⛃<green> od <white>%player%"
+  
+  transfer-invalid-amount: "<red>✘ Nieprawidłowa kwota!"
+  
+  transfer-self: "<red>✘ Nie możesz przelać monet samemu sobie!"

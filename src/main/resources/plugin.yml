@@ -1,0 +1,45 @@
+name: DevMarket
+version: '${project.version}'
+main: pl.devmarket.DevMarket
+api-version: '1.20'
+author: DevMarket Team
+description: System sklepu z pięknymi gradientami
+website: https://github.com/yourname/devmarket
+
+commands:
+  sklep:
+    description: Otwiera sklep
+    usage: /sklep
+    aliases: [shop, market]
+  
+  devmarket:
+    description: Główna komenda pluginu
+    usage: /devmarket [reload]
+    aliases: [dm, dmarket]
+  
+  monety:
+    description: Sprawdź swoje monety
+    usage: /monety [gracz]
+    aliases: [money, bal, balance]
+  
+  pay:
+    description: Przelej monety innemu graczowi
+    usage: /pay <gracz> <ilość>
+    aliases: [przelew, transfer]
+
+permissions:
+  devmarket.admin:
+    description: Dostęp do komendy /devmarket
+    default: op
+  
+  devmarket.shop.use:
+    description: Możliwość używania sklepu
+    default: true
+  
+  devmarket.money.see:
+    description: Możliwość sprawdzania monet
+    default: true
+  
+  devmarket.money.pay:
+    description: Możliwość przelewania monet
+    default: true
