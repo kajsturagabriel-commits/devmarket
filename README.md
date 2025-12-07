@@ -11,26 +11,6 @@ Najlepszy plugin sklepu z pięknymi gradientami dla serwera Minecraft Paper 1.20
 - 🇵🇱 **Pełne spolszczenie**
 - ⚡ **Automatyczna kompilacja** przez GitHub Actions
 
-## 📦 Instalacja
-
-### Metoda 1: Pobierz gotowy .jar (NAJŁATWIEJSZA)
-
-1. Wejdź w zakładkę **Actions** na GitHubie
-2. Kliknij na ostatni build
-3. Pobierz plik `DevMarket` z sekcji Artifacts
-4. Wrzuć plik .jar do folderu `plugins/` na serwerze
-5. Zrestartuj serwer
-
-### Metoda 2: Kompilacja ręczna
-
-Jeśli masz Javę 17+:
-
-\`\`\`bash
-mvn clean package
-\`\`\`
-
-Plik .jar znajdziesz w folderze `target/`
-
 ## 🎮 Komendy
 
 | Komenda | Opis | Uprawnienie |
@@ -69,4 +49,4 @@ Free to use - korzystaj jak chcesz!
 
 ---
 
-Made with ❤️ by v0
+Made with ❤️ by gl0wka
