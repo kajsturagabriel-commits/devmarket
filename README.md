@@ -9,7 +9,6 @@ Najlepszy plugin sklepu z pięknymi gradientami dla serwera Minecraft Paper 1.20
 - 🛒 **Kategorie sklepu** - Bloki, Narzędzia, Jedzenie
 - 🎨 **Gradient lore** - każdy przedmiot wygląda profesjonalnie
 - 🇵🇱 **Pełne spolszczenie**
-- ⚡ **Automatyczna kompilacja** przez GitHub Actions
 
 ## 🎮 Komendy
 
